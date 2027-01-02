@@ -2100,7 +2100,12 @@
 
 //电视直播
 
- "lives":[{"name":"💖雷哥制作者直播","type":0,"url":"https://raw.githubusercontent.com/19860313/01/refs/heads/main/66.txt","epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"},
+ "lives":[{"name":"💖雷哥制作者直播","type":0,"url":"https://raw.giteeusercontent.com/dedicated-tv-source/tv/raw/master/tv1.txt?signature=7h8yk3XkgDl9NcHm2ml4yjsNE-IZtU31eyztO5zHK5A7Uf8k-2nTA_7pZ5KGCaxLvqOU8eysjHDHZuUYSCW05FdRcPl7B50mZEzODya69CeTmdddzL6V_zOzLhiKs16vI1KBWdtdKf3lo4-zH97hPH5JAFqxyED3Jg65DVFQiIBiy7lB4xlUmehUWSV0fKHiigcR1OnAdX8kdXN_9qAo7Aw-97Bde45OKVNhXaWsIc1MFxCCJ6ZFFBAaLlfleGS0sayiWlFLL7v54auRHsF_n8ydeZcbsUxOR1KAU2gSSSVTF4Sj9Pc%3D
+
+
+
+
+","epg":"http://epg.112114.xyz/?ch={name}&date={date}","logo":"https://epg.112114.xyz/logo/{name}.png"},
 	{
       "name": "💖雷哥制作者直播2",
       "type": 0,
